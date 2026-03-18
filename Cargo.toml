@@ -1,0 +1,19 @@
+[package]
+name = "when"
+version = "0.1.0"
+edition = "2021"
+description = "Show files grouped by when they were last modified"
+
+[[bin]]
+name = "when"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["clock"] }
+clap = { version = "4", features = ["derive"] }
+git2 = "0.19"
+ignore = "0.4"
+notify = "6"
+owo-colors = "4"
+serde_json = "1"
